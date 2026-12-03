@@ -207,7 +207,8 @@
 - [A.I. Paper بالعربية](https://www.facebook.com/groups/Arabic.A.I.Paper) - مجتمع مهتم بتعريب ابحاث المؤتمرات والمجلات العلمية وتطبيقاتهم فى أرض الواقع
 - [Hesham Asem](https://www.youtube.com/c/HeshamAsem) - قناة المهندس هشام عاصم علي اليوتيوب لشرح منهج تعلم الاله والتعلم العميق و معالجة اللغه الطبيعية .
 - [Hussam Hourani](https://www.youtube.com/channel/UCb2aFMZk4tlxotB14sNBQXA) -  قناة الدكتور حسام لشرح الكثير من المكتبات المستخدمة في الذكاء الاصطناعي و بايثون. 
-- [Farisology](https://www.youtube.com/channel/UCe2_Z7UrjYngN110gDyttiQ) - سلسله من الفيديوهات حول مقدمة في تعلم الاله 
+- [Farisology](https://www.youtube.com/channel/UCe2_Z7UrjYngN110gDyttiQ) - سلسله من الفيديوهات حول مقدمة في تعلم الاله
+ -[Awesome AI بالعربي](https://github.com/Hussain-2050/awesome-ai-arabic)- قائمة عربية موثقة من 100 مصدر لتعلم الذكاء الاصطناعي بالعربية.
   
 ## امن المعلومات
 
